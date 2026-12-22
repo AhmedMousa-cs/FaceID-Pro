@@ -1,0 +1,43 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python / tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Face database and biometric data (created at runtime)
+faces.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Personal photos and archives
+Team Images/
+photos/
+*.7z
+*.zip
+
+# Model weights / caches
+*.onnx
+*.pt
+*.pth
+models/
+.insightface/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

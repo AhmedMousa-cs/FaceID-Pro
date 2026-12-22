@@ -1,0 +1,38 @@
+# ============================================================
+# Face Recognition App — Requirements
+# Python 3.10+ | CUDA 11.8+ compatible
+# ============================================================
+
+# --- Core Framework ---
+streamlit>=1.35.0
+opencv-python-headless>=4.9.0.80   # headless for cloud deployment
+Pillow>=10.3.0
+numpy>=1.26.4
+
+# --- Face Recognition (InsightFace + ONNX GPU) ---
+insightface>=0.7.3
+onnxruntime-gpu>=1.18.0            # GPU inference via CUDA
+# onnxruntime>=1.18.0              # Uncomment if no GPU available
+
+# --- Database ---
+# SQLite is built-in; no extra package needed
+# Optional: TinyDB for JSON-based storage
+tinydb>=4.8.0
+
+# --- Scientific Stack ---
+scipy>=1.13.0
+scikit-learn>=1.4.0                # cosine similarity, KNN fallback
+
+# --- Emotion Detection (Innovation Feature) ---
+deepface>=0.0.93                   # wraps multiple backends; lightweight API
+tf-keras>=2.16.0                   # required by DeepFace
+
+# --- Utilities ---
+python-dotenv>=1.0.1
+loguru>=0.7.2
+rich>=13.7.1                       # pretty CLI output during registration
+tqdm>=4.66.4
+
+# --- Linting / Dev (CI only) ---
+ruff>=0.4.7
+pytest>=8.2.0
